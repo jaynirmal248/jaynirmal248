@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 84" width="800" height="84" font-family="'Courier New', Courier, monospace">
+<rect x="1" y="1" width="798" height="82" rx="41" fill="#111827" stroke="#1f2937" stroke-width="2"/>
+<g><text x="40" y="44" font-size="26" font-weight="700" fill="#f9fafb">19</text>
+<text x="40" y="64" font-size="11" fill="#9ca3af" letter-spacing="1">COMMITS</text></g><g><text x="230" y="44" font-size="26" font-weight="700" fill="#f9fafb">0</text>
+<text x="230" y="64" font-size="11" fill="#9ca3af" letter-spacing="1">PULL REQS</text></g><g><text x="420" y="44" font-size="26" font-weight="700" fill="#f9fafb">0</text>
+<text x="420" y="64" font-size="11" fill="#9ca3af" letter-spacing="1">STARS</text></g><g><text x="610" y="44" font-size="26" font-weight="700" fill="#f9fafb">20</text>
+<text x="610" y="64" font-size="11" fill="#9ca3af" letter-spacing="1">BEST STREAK</text></g>
+<rect x="1" y="1" width="798" height="82" rx="41" fill="none" stroke="#22c55e" stroke-width="2" stroke-dasharray="40 2000" opacity=".7"><animate attributeName="stroke-dashoffset" values="0;-2400" dur="6s" repeatCount="indefinite"/></rect>
+</svg>
