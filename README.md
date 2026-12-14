@@ -4,7 +4,7 @@
 
 The window shows the weather in Mumbai, Maharashtra, India. The monitor scrolls my latest commits, the shelf holds a book for each language I write.
 
-[GitHub](https://github.com/jaynirmal248) · [Website](https://REPLACE-WITH-YOUR-WEBSITE)
+[GitHub](https://github.com/jaynirmal248) · [Website](https://jaynirmal.com/)
 
 <img src="assets/about.svg" alt="About Jay Nirmal" width="100%"/>
 
